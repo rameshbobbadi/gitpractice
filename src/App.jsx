@@ -9,8 +9,7 @@ function App() {
 
   return (
     <>
-     <p>ramesh</p>
-      <p>online code </p>
+    <p>git repo</p>
     </>
   )
 }
